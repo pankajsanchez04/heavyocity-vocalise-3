@@ -69,3 +69,4 @@ Render the track through your DAW bounce, or use the plugin's built-in render bu
 Heavyocity and Vocalise are trademarks of Heavyocity Media. Windows is a trademark of Microsoft Corporation. This page is an unofficial quick-start reference and is not affiliated with Heavyocity.
 
 <!-- m:c71feb8f39 -->
+
